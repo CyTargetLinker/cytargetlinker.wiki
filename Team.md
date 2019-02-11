@@ -4,7 +4,7 @@
 <br/> Main developer of CyTargetLinker
 <br/> Assistent professor at the Department of Bioinformatics ([BiGCaT](https://www.bigcat.unimaas.nl/)) and the Maastricht Centre for Systems Biology ([MaCSBio](https://www.maastrichtuniversity.nl/research/maastricht-centre-systems-biology)), Maastricht University
 
-* **Susan Steinbusch-Coort**
+* **[Susan Steinbusch-Coort](https://www.linkedin.com/in/susan-steinbusch-coort-6a47542/)**
 <br/> Support and project design
 <br/> Assistent professor at the Department of Bioinformatics ([BiGCaT](https://www.bigcat.unimaas.nl/)), Maastricht University
 
