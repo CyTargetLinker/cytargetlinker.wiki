@@ -1,4 +1,5 @@
 ![](http://apps.cytoscape.org/media/cytargetlinker/CTL-logo.png.png)
+
 Please cite this publication if you are using **CyTargetLinker 4.0.0+** in your research:
 
 > **[CyTargetLinker app update: A flexible solution for network extension in Cytoscape](http://dx.doi.org/10.1371/journal.pone.0082160)**.
