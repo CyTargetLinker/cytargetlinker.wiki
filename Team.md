@@ -1,6 +1,6 @@
 ## CyTargetLinker development
 
-* **Martina Summer-Kutmon**
+* **[Martina Summer-Kutmon](https://www.linkedin.com/in/mkutmon/)**
 <br/> Main developer of CyTargetLinker
 <br/> Assistent professor at the Department of Bioinformatics ([BiGCaT](https://www.bigcat.unimaas.nl/)) and the Maastricht Centre for Systems Biology ([MaCSBio](https://www.maastrichtuniversity.nl/research/maastricht-centre-systems-biology)), Maastricht University
 
